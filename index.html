@@ -27,6 +27,10 @@
             color: #b4477c;
         }
 
+        h3 {
+            color: #b4477c;
+        }
+
         .project {
             background: white;
             padding: 22px;
@@ -38,6 +42,28 @@
         a {
             color: #c33f81;
             font-weight: bold;
+        }
+
+        .download-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .download-button {
+            display: inline-block;
+            background-color: #d45a91;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+
+        .download-button:hover {
+            background-color: #b4477c;
         }
     </style>
 </head>
@@ -54,6 +80,7 @@
 
     <h2>Projects</h2>
 
+    <!-- Project 1 -->
     <div class="project">
         <h2>P1 Zelda Dungeon</h2>
 
@@ -62,11 +89,15 @@
             created for EECS 494.
         </p>
 
-        <a href="https://github.com/GreyRosedadada/QingwenPortfolioWeb/releases/download/p1/Zelda.zip">
-            PDownload P1 Gold
-        </a>
+        <div class="download-buttons">
+            <a class="download-button"
+               href="https://github.com/GreyRosedadada/QingwenPortfolioWeb/releases/download/p1/Zelda.zip">
+                Download P1 Gold
+            </a>
+        </div>
     </div>
 
+    <!-- Project 2 -->
     <div class="project">
         <h2>P2 Gold Spike - Haqi Simulator</h2>
 
@@ -82,9 +113,62 @@
             ranged attack damage and firing frequency.
         </p>
 
-        <a href="https://github.com/GreyRosedadada/QingwenPortfolioWeb/releases/download/p2/haqi.zip">
-            Download Haqi Simulator
-        </a>
+        <div class="download-buttons">
+            <a class="download-button"
+               href="https://github.com/GreyRosedadada/QingwenPortfolioWeb/releases/download/p2/haqi.zip">
+                Download Haqi Simulator
+            </a>
+        </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project">
+        <h2>P3 Gold - Puzzle Platformer</h2>
+
+        <p>
+            A 2.5D puzzle platformer developed in Unity
+            as a team project for EECS 494.
+        </p>
+
+        <p>
+            Players control Ghost and Spirit, two characters
+            with unique abilities, and use their abilities
+            to solve environmental puzzles, overcome obstacles,
+            and explore different levels.
+        </p>
+
+        <h3>My Contributions</h3>
+
+        <ul>
+            <li>Puzzle mechanics and level design</li>
+            <li>Seesaw and breakable bridge mechanics</li>
+            <li>Suspended platforms and Spirit bridges</li>
+            <li>Ghost freezing mechanics</li>
+            <li>Interactive switches and doors</li>
+            <li>Checkpoint system improvements</li>
+            <li>Tutorial implementation</li>
+            <li>Gameplay debugging and testing</li>
+        </ul>
+
+        <h3>Download Game</h3>
+
+        <p>
+            Choose the version that matches your operating system.
+        </p>
+
+        <div class="download-buttons">
+
+            <a class="download-button"
+               href="https://github.com/GreyRosedadada/QingwenPortfolioWeb/releases/download/p3/gold_WINDOWS.zip">
+                Download for Windows
+            </a>
+
+            <a class="download-button"
+               href="https://github.com/GreyRosedadada/QingwenPortfolioWeb/releases/download/p3/gold_MAC.zip">
+                Download for macOS
+            </a>
+
+        </div>
     </div>
 
 </body>
